@@ -1,70 +1,55 @@
-# Ubuntu Simulation System GUI
+# Ubuntu Desktop Portfolio
 
-[![Build](https://img.shields.io/github/actions/workflow/status/dawidolko/Ubuntu-Simulaing-System-GUI/Build.yml?label=build&logo=github)](https://github.com/dawidolko/Ubuntu-Simulaing-System-GUI/actions)
-[![License](https://img.shields.io/github/license/dawidolko/Ubuntu-Simulaing-System-GUI)](https://github.com/dawidolko/Ubuntu-Simulaing-System-GUI/blob/main/LICENSE)
-[![Stars](https://img.shields.io/github/stars/dawidolko/Ubuntu-Simulaing-System-GUI?style=social)](https://github.com/dawidolko/Ubuntu-Simulaing-System-GUI/stargazers)
+A portfolio site shaped like the Ubuntu 20.04 desktop, built with Next.js and Tailwind CSS. It boots, shows a lock screen, and then a GNOME-style desktop with a dock on the left, a top bar, draggable windows and right-click menus. Each desktop application is an entry in [`apps.config.js`](https://github.com/dawidolko/Ubuntu-Simulaing-System-GUI/blob/main/apps.config.js) with its icon, title and the component that renders it.
 
-## Overview
+The site is exported to static files. It is not affiliated with Canonical or Ubuntu.
 
-A fully customizable portfolio website that recreates the Ubuntu desktop experience entirely in the browser. Built with React and JavaScript, this single-page application simulates a complete operating system interface with draggable windows, application launcher, dock, themed applications, wallpapers, and more.
+**Live demo:** https://ubuntu.dawidolko.pl
 
-### Key Features
+## Credits
 
-- 🟠 **Authentic Ubuntu UI** - Pixel-perfect desktop experience
-- 📱 **Responsive Design** - Works on desktop and mobile devices
-- 🎨 **Customizable Themes** - Change wallpapers and color schemes
-- 🪟 **Draggable Windows** - Fully interactive window management
-- 📂 **Built-in Applications** - Terminal, Files, Firefox, and more
-- 🔐 **Lock Screen** - Authentic login experience
-- 📋 **Context Menus** - Right-click functionality
-- ⚙️ **Settings Panel** - Customize your experience
-- 🌐 **PWA Support** - Install as a progressive web app
+This repository is an adaptation of [vivek9patel.github.io](https://github.com/vivek9patel/vivek9patel.github.io) by [Vivek Patel](https://github.com/vivek9patel), released under the MIT licence. The [LICENSE](https://github.com/dawidolko/Ubuntu-Simulaing-System-GUI/blob/main/LICENSE) keeps both notices (Copyright (c) 2020 vivek9patel, Copyright (c) 2024 dawidolko).
 
-## Technology Stack
+According to [`CREDITS.md`](https://github.com/dawidolko/Ubuntu-Simulaing-System-GUI/blob/main/CREDITS.md) and the commit history, this fork:
 
-- **React** - Frontend framework
-- **JavaScript** - Core programming language
-- **CSS3** - Styling and animations
-- **HTML5** - Markup structure
-- **PWA** - Progressive Web App capabilities
+- renamed and edited the original `components/apps/vivek.js` as `components/apps/dawidolko.js` and replaced the bio and CV
+- adapted the content, styling and applications
+- added an accessibility panel, reduced-motion support, `sitemap.xml`, and delayed analytics loading until after the page loads
 
-## Project Structure
+Icons come from the [Yaru](https://github.com/ubuntu/yaru) theme (CC BY-SA 4.0) and the Ubuntu font is under the Ubuntu Font Licence; see `CREDITS.md`.
 
-```
-Ubuntu-Simulaing-System-GUI/
-├── src/
-│   ├── components/
-│   ├── apps/
-│   ├── styles/
-│   └── assets/
-├── public/
-└── README.md
-```
+## Features
 
-## Quick Start
+- Boot screen, lock screen and shutdown, remembered in `localStorage`
+- GNOME-style dock, "show applications" grid, top bar with status menu and clock
+- Draggable windows (`react-draggable`) and desktop context menus
+- Apps from `apps.config.js`: Google Chrome, Calc, About dawidolko, Visual Studio Code, Terminal, Spotify, Settings, Trash, Contact Me (gedit)
+- Terminal with simulated commands (`cd`, `ls`, `pwd`, `echo`, `clear`, `exit`, `sudo`, and commands that open apps)
+- Calculator that evaluates expressions with `expr-eval`
+- Contact form (gedit) that sends through EmailJS from the browser
+- Wallpaper choice in Settings, saved in `localStorage`
+- Optional Google Analytics 4 via `react-ga4`
 
-```bash
-# Clone repository
-git clone https://github.com/dawidolko/Ubuntu-Simulaing-System-GUI.git
+## Tech stack
 
-# Navigate to project
-cd Ubuntu-Simulaing-System-GUI
+From [`package.json`](https://github.com/dawidolko/Ubuntu-Simulaing-System-GUI/blob/main/package.json):
 
-# Install dependencies
-npm install
+| Area | Packages |
+| --- | --- |
+| Framework | Next.js 13 (`next export`), React 18 |
+| Styling | Tailwind CSS 3, PostCSS, Autoprefixer |
+| Windows / menus | `react-draggable`, `react-onclickoutside`, jQuery 3 |
+| Apps | `expr-eval` (calculator), `@emailjs/browser` (contact form) |
+| Analytics | `react-ga4` |
 
-# Run development server
-npm start
+## Related projects
 
-# Build for production
-npm run build
-```
+Four desktop-simulator portfolios share this idea: [Windows](https://github.com/dawidolko/Windows-Simulaing-System-GUI), Ubuntu (this repo), [macOS](https://github.com/dawidolko/Macos-Simulaing-System-GUI) and [Deepin Linux](https://github.com/dawidolko/Linux-Simulaing-System-GUI).
 
-## Author
+## Pages
 
-**Dawid Olko**
-- GitHub: https://github.com/dawidolko
-
-## License
-
-This project is licensed under the MIT License - see the LICENSE file for details.
+- [[Getting Started|Getting-Started]]
+- [[Architecture]]
+- [[Deployment]]
+- [[FAQ]]
+- [[Support]]
