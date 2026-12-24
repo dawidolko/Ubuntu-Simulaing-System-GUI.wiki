@@ -22,7 +22,7 @@ Add an entry to `apps.config.js` with a `screen` function, and set `favourite: t
 
 ### Is there a web app manifest?
 
-No. The README says "SEO and PWA ready", but the repository has no manifest file; `components/SEO/Meta.js` only sets meta tags, a canonical URL and JSON-LD.
+Yes, `public/manifest.webmanifest`, with a service worker in `public/sw.js`. `components/SEO/Meta.js` sets the meta tags, the canonical URL and the JSON-LD.
 
 ### Which Node version and package manager?
 

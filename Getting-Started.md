@@ -36,4 +36,4 @@ npm run build   # next build && next export && node scripts/finish-export.mjs  -
 npm start       # next start
 ```
 
-There is no separate `export` script (the README lists `npm run export`, but the export already runs inside `build`). There are no test or lint scripts.
+There is no separate `export` script; the export runs inside `build`. There are no test or lint scripts.
