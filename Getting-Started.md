@@ -37,3 +37,5 @@ npm start       # next start
 ```
 
 There is no separate `export` script; the export runs inside `build`. There are no test or lint scripts.
+
+<img src="https://raw.githubusercontent.com/dawidolko/Ubuntu-Simulaing-System-GUI/main/docs/readme/mobile.webp" alt="Ubuntu Desktop Portfolio on a phone" width="300">

@@ -1,5 +1,7 @@
 # Ubuntu Desktop Portfolio
 
+![Ubuntu Desktop Portfolio: a picture of the project above a band with its logo, its name and ubuntu.dawidolko.pl](https://raw.githubusercontent.com/wiki/dawidolko/Ubuntu-Simulaing-System-GUI/images/banner.jpg)
+
 A portfolio site shaped like the Ubuntu 20.04 desktop, built with Next.js and Tailwind CSS. It boots, shows a lock screen, and then a GNOME-style desktop with a dock on the left, a top bar, draggable windows and right-click menus. Each desktop application is an entry in [`apps.config.js`](https://github.com/dawidolko/Ubuntu-Simulaing-System-GUI/blob/main/apps.config.js) with its icon, title and the component that renders it.
 
 The site is exported to static files. It is not affiliated with Canonical or Ubuntu.
@@ -29,6 +31,8 @@ Icons come from the [Yaru](https://github.com/ubuntu/yaru) theme (CC BY-SA 4.0) 
 - Contact form (gedit) that sends through EmailJS from the browser
 - Wallpaper choice in Settings, saved in `localStorage`
 - Optional Google Analytics 4 via `react-ga4`
+
+![Ubuntu Desktop Portfolio on a desktop screen](https://raw.githubusercontent.com/dawidolko/Ubuntu-Simulaing-System-GUI/main/docs/readme/desktop.webp)
 
 ## Tech stack
 
